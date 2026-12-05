@@ -1,0 +1,21 @@
+{
+  "name": "Tuyển sinh Sau đại học - PHP & Supabase",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "forwardPorts": [8000],
+  "portsAttributes": {
+    "8000": {
+      "label": "Web Tuyển sinh (PHP)",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "postAttachCommand": "php -S 0.0.0.0:8000 -t tuyensinh",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "bmewburn.vscode-intelephense-client"
+      ]
+    }
+  }
+}
