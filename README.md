@@ -4,7 +4,7 @@
 ## Thông Tin Chung
 
 - **Giảng viên hướng dẫn:** Huỳnh Phước Hải
-- **Phân hệ đảm nhận:** Quản lý Học vụ Sau đại học
+- **Phân hệ đảm nhận:** Quản lý Tuyển sinh Sau đại học
 - **Organization:** DH24PM-Nhom01-CNM CNPM
 - **Repository:** quan-ly-hoc-vu-sdh
 
