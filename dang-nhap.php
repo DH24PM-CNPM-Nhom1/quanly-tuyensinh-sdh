@@ -8,11 +8,11 @@ if($_SERVER['REQUEST_METHOD']==='POST'){chk();
 ?><!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Đăng nhập - Tuyển sinh Sau đại học</title><link rel="stylesheet" href="assets/style.css"></head><body>
 <div class="auth"><div class="hero"><h1>Tuyển sinh Thạc sĩ và Tiến sĩ trực tuyến</h1><p>Nộp hồ sơ, theo dõi kết quả xét tuyển và xác nhận nhập học tại một nơi.</p></div>
-<div class="box"><h1>Đăng nhập</h1><p class="sub">Dùng tài khoản đã đăng ký với nhà trường.</p><br>
+<div class="box"><h1>Đăng nhập</h1><p class="sub">Dùng Email đã đăng ký với nhà trường.</p><br>
 <?php if(isset($_GET['m'])): ?><div class="note">Nhập học thành công. Hãy đăng nhập lại để vào cổng học viên.</div><?php endif; ?>
 <?php if($err): ?><div class="note" style="border-color:var(--bad);background:#FDE7E5;color:var(--bad)"><?= e($err) ?></div><?php endif; ?>
 <form method="post" class="form"><?= hid() ?>
-<div><label>Tên đăng nhập</label><input name="username" required></div>
+<div><label>Email đăng nhập</label><input name="username" required></div>
 <div><label>Mật khẩu</label><input type="password" name="password" required></div>
 <button class="btn">Đăng nhập</button></form>
 <p class="hint"><a href="index.php">Về trang chủ</a></p>
