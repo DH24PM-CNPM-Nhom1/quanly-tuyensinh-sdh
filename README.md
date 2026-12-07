@@ -34,7 +34,7 @@
 ## Danh Sách Thành Viên & Phân Công Vai Trò
 
 | STT | MSSV | Họ và Tên | Vai trò chính | Nhiệm vụ đảm nhận |
-|---|---|----|---|---|
+|---|---|---|---|---|
 | 1 | DPM235454 | Nguyễn Hữu Nghĩa | Product Owner / Team Lead | Điều phối tiến độ, quản lý Sprint Backlog, phân chia task và làm việc với GVHD. |
 | 2 | DPM235476 | Nguyễn Hùng Tấn | Frontend / Mobile Developers | Phát triển giao diện Web/Mobile, đảm bảo đồng bộ UI/UX. |
 | 3 | DPM235485 | Nguyễn Đặng Anh Thư | Frontend / Mobile Developers | Phát triển giao diện Web/Mobile, đảm bảo đồng bộ UI/UX. |
